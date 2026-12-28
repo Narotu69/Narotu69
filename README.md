@@ -1,4 +1,5 @@
 
+
 <!-- ===================================================== -->
 <!--       DIGBIJAYA ROUL | ANIME DEVELOPER PROFILE        -->
 <!-- ===================================================== -->
@@ -39,12 +40,14 @@ const digbijaya = {
     name: "Digbijaya Roul",
     username: "Narotu69",
     role: "Full Stack Developer",
+
     interests: [
         "Full Stack Development",
         "Artificial Intelligence",
         "Modern UI/UX",
         "Software Engineering"
     ],
+
     motto: "Code. Create. Innovate. Repeat."
 };
 ```
@@ -55,7 +58,7 @@ const digbijaya = {
 
 <div align="center">
 
-<img src="./anime-developer.gif"
+<img src="./anime-developer.gif.gif"
      width="420"
      alt="Chibi Anime Programmer"/>
 
@@ -190,7 +193,3 @@ A MERN-based calendar application with authentication, event management, reminde
 </div>
 
 <!-- =============== END OF PROFILE =============== -->
-
-
-
-
