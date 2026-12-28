@@ -1,7 +1,7 @@
 
-<!-- ================================================== -->
-<!--       DIGBIJAYA ROUL | PREMIUM GITHUB PROFILE      -->
-<!-- ================================================== -->
+<!-- ====================================================== -->
+<!--       DIGBIJAYA ROUL | PREMIUM GITHUB PROFILE          -->
+<!-- ====================================================== -->
 
 <div align="center">
 
@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Building+Modern+Web+Applications;React+%7C+TypeScript+%7C+Node.js;Turning+Ideas+Into+Digital+Products;Code.+Create.+Innovate.+Repeat." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Building+Modern+Web+Applications;React+%7C+TypeScript+%7C+Node.js;Turning+Ideas+Into+Digital+Products;Code.+Create.+Innovate.+Repeat."/>
 
 <br/><br/>
 
@@ -96,7 +96,7 @@ const digbijaya = {
 A modern weather forecasting application built with React, TypeScript and Tailwind CSS.
 
 <a href="https://github.com/Narotu69/Weather-app">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -106,7 +106,7 @@ A modern weather forecasting application built with React, TypeScript and Tailwi
 A project focused on task organization and management.
 
 <a href="https://github.com/Narotu69/Task-management">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -116,8 +116,18 @@ A project focused on task organization and management.
 A MERN-based calendar application with authentication, event management, reminders and responsive calendar views.
 
 <a href="https://github.com/Narotu69/chrono">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</div>
+
+---
+
+## 🐍 MY CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Narotu69/Narotu69/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -155,7 +165,7 @@ A MERN-based calendar application with authentication, event management, reminde
 
 <div align="center">
 
-### ⚡ "BUILDING THE FUTURE, ONE LINE OF CODE AT A TIME."
+### ⚡ BUILDING THE FUTURE, ONE LINE OF CODE AT A TIME.
 
 <br/>
 
@@ -166,5 +176,6 @@ A MERN-based calendar application with authentication, event management, reminde
 </div>
 
 <!-- =============== END OF PROFILE =============== -->
+
 
 
