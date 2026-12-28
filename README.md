@@ -1,7 +1,7 @@
 
-<!-- ====================================================== -->
-<!--       DIGBIJAYA ROUL | PREMIUM GITHUB PROFILE          -->
-<!-- ====================================================== -->
+<!-- ===================================================== -->
+<!--       DIGBIJAYA ROUL | ANIME DEVELOPER PROFILE        -->
+<!-- ===================================================== -->
 
 <div align="center">
 
@@ -25,7 +25,7 @@
 
 ## 👨‍💻 ABOUT ME
 
-Hello! I'm **Digbijaya Roul**, a Full Stack Developer passionate about creating modern, responsive and scalable web applications.
+Hello! I'm **Digbijaya Roul**, a Full Stack Developer passionate about building modern, responsive and scalable web applications.
 
 - 💻 Full Stack Developer
 - 🚀 Interested in modern web technologies.
@@ -39,17 +39,31 @@ const digbijaya = {
     name: "Digbijaya Roul",
     username: "Narotu69",
     role: "Full Stack Developer",
-
     interests: [
         "Full Stack Development",
         "Artificial Intelligence",
         "Modern UI/UX",
         "Software Engineering"
     ],
-
     motto: "Code. Create. Innovate. Repeat."
 };
 ```
+
+---
+
+## 🎮 MY ANIME DEVELOPER IDENTITY
+
+<div align="center">
+
+<img src="./anime-developer.gif"
+     width="420"
+     alt="Chibi Anime Programmer"/>
+
+### 💙 Coding is my superpower!
+
+*Dream. Code. Build. Repeat.*
+
+</div>
 
 ---
 
@@ -91,7 +105,7 @@ const digbijaya = {
 
 <div align="center">
 
-### 🌦️ Weather App
+### 🌦️ WEATHER APP
 
 A modern weather forecasting application built with React, TypeScript and Tailwind CSS.
 
@@ -101,7 +115,7 @@ A modern weather forecasting application built with React, TypeScript and Tailwi
 
 <br/><br/>
 
-### 📋 Task Management
+### 📋 TASK MANAGEMENT
 
 A project focused on task organization and management.
 
@@ -111,7 +125,7 @@ A project focused on task organization and management.
 
 <br/><br/>
 
-### 📅 Chrono
+### 📅 CHRONO
 
 A MERN-based calendar application with authentication, event management, reminders and responsive calendar views.
 
@@ -127,7 +141,9 @@ A MERN-based calendar application with authentication, event management, reminde
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Narotu69/Narotu69/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Narotu69/Narotu69/output/github-contribution-grid-snake-dark.svg"
+     width="100%"
+     alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -165,9 +181,7 @@ A MERN-based calendar application with authentication, event management, reminde
 
 <div align="center">
 
-### ⚡ BUILDING THE FUTURE, ONE LINE OF CODE AT A TIME.
-
-<br/>
+### 💙 DREAM BIG. CODE SMART. BUILD THE FUTURE.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:082F49,100:020617&height=130&section=footer" width="100%"/>
 
@@ -176,6 +190,7 @@ A MERN-based calendar application with authentication, event management, reminde
 </div>
 
 <!-- =============== END OF PROFILE =============== -->
+
 
 
 
